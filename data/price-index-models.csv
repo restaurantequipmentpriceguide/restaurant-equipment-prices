@@ -1,0 +1,299 @@
+month,category,id,name,prev_sales,prev_median_usd,sales,median_usd,change
+2026-09,cooking,turbochef/encore2,Turbochef Encore 2,10,437,3,900,1.0595
+2026-09,cooking,waring/cts1000,Waring CTS1000,3,31,3,115,2.7097
+2026-09,refrigeration,true/t35hc,True T-35-HC,12,673,11,624,-0.0721
+2026-09,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,20,235,10,254,0.0787
+2026-09,refrigeration,true/t19fhc,True T-19F-HC,6,515,7,574,0.1156
+2026-09,refrigeration,true/t35,True T-35,14,205,6,373,0.8171
+2026-09,refrigeration,true/gdm12,True GDM-12,3,120,4,160,0.3284
+2026-09,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,7,209,3,210,0.0048
+2026-09,refrigeration,true/gdm72hc,True GDM-72-HC,5,700,3,700,0.0000
+2026-09,holding_warming,avantco/177w50,Avantco 177W50,3,25,6,53,1.1200
+2026-09,display_merchandising,true/tvm48slhc,True TVM-48SL-HC,3,155,3,400,1.5806
+2026-08,cooking,turbochef/encore2,Turbochef Encore 2,4,888,10,437,-0.5076
+2026-08,cooking,waring/cts1000,Waring CTS1000,3,23,3,31,0.3478
+2026-08,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,7,330,20,235,-0.2879
+2026-08,refrigeration,true/t35,True T-35,7,280,14,205,-0.2679
+2026-08,refrigeration,true/t35hc,True T-35-HC,20,513,12,673,0.3122
+2026-08,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,4,218,7,209,-0.0391
+2026-08,refrigeration,true/t19fhc,True T-19F-HC,8,512,6,515,0.0049
+2026-08,refrigeration,desmon/gbf15-etl,Desmon GBF-15+ETL,5,3300,5,1500,-0.5455
+2026-08,refrigeration,true/gdm72hc,True GDM-72-HC,19,724,5,700,-0.0331
+2026-08,refrigeration,true/gdm72fhc,True GDM-72F-HC,13,731,5,385,-0.4733
+2026-08,refrigeration,true/gdm12,True GDM-12,5,41,3,120,1.9378
+2026-08,refrigeration,true/gdm49fhc,True GDM-49F-HC,5,725,3,1000,0.3793
+2026-08,display_merchandising,true/tvm48slhc,True TVM-48SL-HC,5,400,3,155,-0.6125
+2026-07,refrigeration,true/t35hc,True T-35-HC,10,699,20,513,-0.2668
+2026-07,refrigeration,true/gdm72hc,True GDM-72-HC,31,800,19,724,-0.0950
+2026-07,refrigeration,true/gdm72fhc,True GDM-72F-HC,26,1000,13,731,-0.2690
+2026-07,refrigeration,true/gdm49hc,True GDM-49-HC,20,525,10,612,0.1657
+2026-07,refrigeration,true/t19fhc,True T-19F-HC,6,343,8,512,0.4938
+2026-07,refrigeration,true/t35,True T-35,8,395,7,280,-0.2911
+2026-07,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,9,105,7,330,2.1429
+2026-07,refrigeration,desmon/gbf15-etl,Desmon GBF-15+ETL,4,1425,5,3300,1.3158
+2026-07,refrigeration,true/gdm12,True GDM-12,5,105,5,41,-0.6095
+2026-07,refrigeration,true/gdm26,True GDM-26,3,155,4,80,-0.4839
+2026-07,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,9,165,4,218,0.3182
+2026-07,refrigeration,true/t23fhc,True T-23F-HC,4,475,4,380,-0.2000
+2026-07,food_preparation,hobart/hti7lh26,Hobart HTi-7LH26,11,175,9,145,-0.1714
+2026-07,food_preparation,hobart/hti7lh4w,Hobart HTi-7LH4W,5,220,3,259,0.1775
+2026-07,display_merchandising,true/tvm48slhc,True TVM-48SL-HC,6,368,5,400,0.0885
+2026-06,refrigeration,true/gdm72hc,True GDM-72-HC,20,810,31,800,-0.0123
+2026-06,refrigeration,true/gdm72fhc,True GDM-72F-HC,13,1025,26,1000,-0.0244
+2026-06,refrigeration,true/gdm49hc,True GDM-49-HC,10,525,20,525,0.0010
+2026-06,refrigeration,habco/se18,Habco SE18,3,182,11,200,0.1019
+2026-06,refrigeration,true/t35hc,True T-35-HC,7,730,10,699,-0.0425
+2026-06,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,5,200,9,165,-0.1750
+2026-06,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,5,105,9,105,0.0000
+2026-06,refrigeration,true/t19fhc,True T-19F-HC,3,652,6,343,-0.4743
+2026-06,refrigeration,aht/rios100,AHT RIO S 100,3,296,5,210,-0.2905
+2026-06,refrigeration,desmon/gbf15-etl,Desmon GBF-15+ETL,3,999,4,1425,0.4264
+2026-06,refrigeration,true/t23fhc,True T-23F-HC,5,626,4,475,-0.2412
+2026-06,refrigeration,true/gdm26,True GDM-26,3,140,3,155,0.1071
+2026-06,food_preparation,hobart/hti7lh26,Hobart HTi-7LH26,8,152,11,175,0.1513
+2026-06,food_preparation,hobart/hti7lh4w,Hobart HTi-7LH4W,4,280,5,220,-0.2143
+2026-06,beverage,crane/58004,Crane 5800-4,20,600,9,610,0.0167
+2026-05,cooking,sharp/r21lvf,Sharp R-21LVF,4,49,7,61,0.2579
+2026-05,refrigeration,true/gdm49hc,True GDM-49-HC,6,613,10,525,-0.1437
+2026-05,refrigeration,true/t35hc,True T-35-HC,4,865,7,730,-0.1561
+2026-05,refrigeration,true/gdm49fhc,True GDM-49F-HC,5,950,6,1025,0.0790
+2026-05,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,11,424,5,105,-0.7524
+2026-05,refrigeration,habco/se18,Habco SE18,17,300,3,182,-0.3950
+2026-05,food_preparation,hobart/hti7lh,Hobart HTi-7LH,8,155,8,155,-0.0032
+2026-05,food_preparation,hobart/hti7lh26,Hobart HTi-7LH26,6,165,8,152,-0.0788
+2026-05,food_preparation,hobart/hti7lh4w,Hobart HTi-7LH4W,8,286,4,280,-0.0225
+2026-05,beverage,crane/58004,Crane 5800-4,44,775,20,600,-0.2258
+2026-04,cooking,sharp/r21lvf,Sharp R-21LVF,10,51,4,49,-0.0396
+2026-04,cooking,turbochef/hhc2020,Turbochef HhC2020,3,524,3,509,-0.0286
+2026-04,refrigeration,habco/se18,Habco SE18,23,280,17,300,0.0714
+2026-04,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,3,399,11,424,0.0627
+2026-04,refrigeration,true/t19f,True T-19F,4,668,7,410,-0.3858
+2026-04,refrigeration,true/gdm49hc,True GDM-49-HC,5,801,6,613,-0.2353
+2026-04,refrigeration,true/gdm49fhc,True GDM-49F-HC,5,1251,5,950,-0.2406
+2026-04,refrigeration,true/gdm49,True GDM-49,5,775,4,560,-0.2774
+2026-04,food_preparation,hobart/hti7lh4w,Hobart HTi-7LH4W,6,365,8,286,-0.2152
+2026-04,food_preparation,hobart/hti7lh26,Hobart HTi-7LH26,12,185,6,165,-0.1057
+2026-04,holding_warming,winco/fws500,Winco FW-S500,3,38,3,26,-0.3158
+2026-04,beverage,crane/58004,Crane 5800-4,3,899,44,775,-0.1379
+2026-04,beverage,jbt/2ndgenmfjhe,JBT 2ND-GEN-MFJ-HE,5,405,6,1050,1.5914
+2026-04,display_merchandising,true/gdm19tld,TRUE GDM-19T-LD,3,61,3,64,0.0492
+2026-03,cooking,merrychef/eikone2s,MerryChef EikonE2S,4,791,5,2850,2.6012
+2026-03,cooking,turbochef/hhc2020,Turbochef HhC2020,4,675,3,524,-0.2237
+2026-03,refrigeration,habco/se18,Habco SE18,33,299,23,280,-0.0635
+2026-03,refrigeration,habco/se18hc,Habco SE18HC,6,302,8,280,-0.0728
+2026-03,refrigeration,habco/se12,Habco SE12,3,290,5,295,0.0173
+2026-03,refrigeration,true/gdm49,True GDM-49,6,460,5,775,0.6848
+2026-03,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,8,424,3,399,-0.0590
+2026-01,cooking,merrychef/eikone2s,MerryChef EikonE2S,3,500,4,863,0.7250
+2026-01,cooking,amana/rcs10ts,Amana RCS10TS,3,111,3,51,-0.5405
+2026-01,cooking,pitco-frialator/sg14,Pitco Frialator SG14,3,185,3,335,0.8107
+2026-01,cooking,turbochef/hhc2020,Turbochef HhC2020,5,730,3,1299,0.7795
+2026-01,refrigeration,habco/se18,Habco SE18,8,307,16,300,-0.0244
+2026-01,refrigeration,delfield/406pstar2,Delfield 406P-STAR2,25,110,9,135,0.2272
+2026-01,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,6,123,7,424,2.4611
+2026-01,refrigeration,beverage-air/ucr27a,Beverage Air UCR27A,4,42,3,150,2.6140
+2026-01,refrigeration,beverage-air/ucr48a,Beverage Air UCR48A,4,148,3,300,1.0270
+2026-01,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,3,201,3,200,-0.0050
+2026-01,refrigeration,true/t35,True T-35,12,500,3,492,-0.0160
+2026-01,food_preparation,vita-mix/vm0145,Vita-Mix VM0145,4,281,7,155,-0.4484
+2026-01,food_preparation,hobart/hti7lh26,Hobart HTi-7LH26,5,110,5,115,0.0455
+2025-12,cooking,amana/rcs10ts,Amana RCS10TS,3,86,3,111,0.2907
+2025-12,cooking,giles/eof24,Giles EOF-24,3,0,3,26,99.0769
+2025-12,cooking,merrychef/eikone2s,MerryChef EikonE2S,4,1063,3,500,-0.5294
+2025-12,cooking,pitco-frialator/sg14,Pitco Frialator SG14,4,163,3,185,0.1385
+2025-12,cooking,rinnai/rer55asn,Rinnai RER55ASN,3,31,3,6,-0.8065
+2025-12,refrigeration,delfield/406pstar2,Delfield 406P-STAR2,17,125,25,110,-0.1200
+2025-12,refrigeration,true/t35,True T-35,8,326,12,500,0.5337
+2025-12,refrigeration,habco/se18,Habco SE18,7,155,8,307,0.9806
+2025-12,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,4,401,6,123,-0.6945
+2025-12,refrigeration,delfield/406pstar4,Delfield 406P-STAR4,7,161,5,145,-0.0994
+2025-12,refrigeration,beverage-air/ucr48a,Beverage Air UCR48A,3,199,4,148,-0.2563
+2025-12,refrigeration,true/gdm12hc,True GDM-12-HC,3,334,4,115,-0.6557
+2025-12,refrigeration,true/t23fhc,True T-23F-HC,3,706,4,763,0.0800
+2025-12,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,5,76,3,201,1.6444
+2025-12,refrigeration,true/t23f,True T-23F,7,210,3,100,-0.5238
+2025-12,beverage,jun-air/87r4mn1hsbhh,Jun-Air 87R-4MN1-HSBHH,5,120,4,56,-0.5333
+2025-11,cooking,merrychef/eikone2s,MerryChef EikonE2S,4,925,4,1063,0.1486
+2025-11,cooking,amana/rcs10ts,Amana RCS10TS,6,91,3,86,-0.0523
+2025-11,cooking,giles/eof24,Giles EOF-24,5,7,3,0,-0.9629
+2025-11,refrigeration,true/t35,True T-35,6,488,8,326,-0.3313
+2025-11,refrigeration,habco/se18,Habco SE18,9,200,7,155,-0.2250
+2025-11,refrigeration,true/t23f,True T-23F,4,293,7,210,-0.2833
+2025-11,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,13,200,5,76,-0.6200
+2025-11,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,14,293,4,401,0.3686
+2025-11,refrigeration,beverage-air/ucr48a,Beverage Air UCR48A,16,300,3,199,-0.3367
+2025-11,refrigeration,true/gdm12hc,True GDM-12-HC,4,195,3,334,0.7129
+2025-10,cooking,amana/rcs10ts,Amana RCS10TS,9,65,6,91,0.3962
+2025-10,cooking,pitco-frialator/ssh75,Pitco SSH75,3,775,6,498,-0.3581
+2025-10,cooking,merrychef/eikone2s,MerryChef EikonE2S,3,451,4,925,1.0510
+2025-10,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,15,125,14,293,1.3440
+2025-10,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,8,205,13,200,-0.0244
+2025-10,refrigeration,habco/se18,Habco SE18,12,158,9,200,0.2658
+2025-10,refrigeration,true/gdm12,True GDM-12,4,23,8,118,4.1282
+2025-10,refrigeration,true/t35hc,True T-35-HC,4,467,8,512,0.0964
+2025-10,refrigeration,true/t35,True T-35,8,513,6,488,-0.0497
+2025-10,refrigeration,true/t19fhc,True T-19F-HC,4,888,5,646,-0.2721
+2025-10,refrigeration,true/t23f,True T-23F,5,245,4,293,0.1959
+2025-10,refrigeration,true/t49,True T-49,3,425,4,678,0.5941
+2025-10,refrigeration,true/gdm26hc,True GDM-26-HC,3,31,3,605,18.5098
+2025-10,food_preparation,precision/hd60,Precision HD-60,4,1113,4,1301,0.1694
+2025-10,holding_warming,alto-shaam/750s,Alto Shaam 750-S,5,205,3,310,0.5122
+2025-10,beverage,curtis/gemss63a1000,Curtis GEMSS63A1000,6,50,3,300,5.0000
+2025-10,beverage,newco/fpm1,Newco Enterprises Inc. FPM-1,4,22,3,8,-0.6359
+2025-09,cooking,amana/rcs10ts,Amana RCS10TS,3,18,9,65,2.6111
+2025-09,cooking,fri-jado/tdr7p,Fri-jado TDR7-P,4,36,4,19,-0.4648
+2025-09,cooking,cleveland/21cet8,Cleveland 21CET8,3,100,3,80,-0.2000
+2025-09,cooking,merrychef/eikone2s,MerryChef EikonE2S,4,713,3,451,-0.3675
+2025-09,cooking,pitco-frialator/sg14,Pitco Frialator SG14,4,93,3,215,1.3118
+2025-09,refrigeration,habco/se18,Habco SE18,9,300,12,158,-0.4733
+2025-09,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,5,265,8,205,-0.2264
+2025-09,refrigeration,true/t35,True T-35,4,525,8,513,-0.0219
+2025-09,refrigeration,true/gdm12,True GDM-12,8,63,4,23,-0.6318
+2025-09,refrigeration,true/t19fhc,True T-19F-HC,6,650,4,888,0.3664
+2025-09,refrigeration,true/t35hc,True T-35-HC,10,675,4,467,-0.3082
+2025-09,refrigeration,ge/fcm16slb,GE FCM16SLB,5,200,3,235,0.1749
+2025-09,refrigeration,traulsen/g10010,Traulsen G10010,3,26,3,185,6.1154
+2025-09,warewashing,noble/uh30e,Noble UH30-E,3,200,3,355,0.7749
+2025-09,beverage,curtis/gemts10a1000,Curtis GEMTS10A1000,3,104,5,56,-0.4614
+2025-09,beverage,newco/fpm1,Newco Enterprises Inc. FPM-1,3,7,4,22,2.1384
+2025-09,beverage,bunn/ultra2,Bunn ULTRA-2,5,220,3,800,2.6364
+2025-09,beverage,crathco/d253,Crathco D25-3,4,16,3,376,22.4927
+2025-09,beverage,curtis/g4gems63a1000,Curtis G4GEMS63A1000,3,45,3,66,0.4663
+2025-08,cooking,fri-jado/tdr7p,Fri-jado TDR7-P,8,70,4,36,-0.4928
+2025-08,cooking,merrychef/eikone2s,MerryChef EikonE2S,4,750,4,713,-0.0493
+2025-08,cooking,nu-vu/sub123,Nu Vu SUB-123,5,110,4,75,-0.3181
+2025-08,cooking,pitco-frialator/sg14,Pitco Frialator SG14,4,148,4,93,-0.3717
+2025-08,refrigeration,habco/se18,Habco SE18,10,260,9,300,0.1538
+2025-08,refrigeration,true/gdm12,True GDM-12,3,50,8,63,0.2500
+2025-08,refrigeration,true/t19fhc,True T-19F-HC,3,720,6,650,-0.0979
+2025-08,refrigeration,ge/fcm16slb,GE FCM16SLB,6,212,5,200,-0.0554
+2025-08,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,10,193,5,265,0.3730
+2025-08,refrigeration,true/t19f,True T-19F,7,41,5,140,2.4130
+2025-08,refrigeration,dukers/dsp29,DUKERS DSP29,6,300,4,500,0.6667
+2025-08,refrigeration,sub-zero/611s3,Sub Zero 611/S 3,4,436,4,473,0.0850
+2025-08,refrigeration,true/t35,True T-35,4,426,4,525,0.2327
+2025-08,refrigeration,traulsen/g10010,Traulsen G10010,7,229,3,26,-0.8865
+2025-08,food_preparation,omcan/302518,OMCAN 302-5/18,3,0,3,23,2299.0000
+2025-08,beverage,bunn/ultra2,Bunn ULTRA-2,3,462,5,220,-0.5238
+2025-08,beverage,fetco/e32015,fetco E32015,4,53,3,51,-0.0311
+2025-08,beverage,newco/fpm1,Newco Enterprises Inc. FPM-1,5,15,3,7,-0.5330
+2025-08,display_merchandising,tekna/4400nfn,TEKNA 4400NFN,3,384,3,285,-0.2578
+2025-07,cooking,merrychef/eikone2s,MerryChef EikonE2S,3,1525,4,750,-0.5082
+2025-07,refrigeration,habco/se18,Habco SE18,12,196,10,260,0.3299
+2025-07,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,9,209,10,193,-0.0765
+2025-07,refrigeration,true/t19f,True T-19F,6,76,7,41,-0.4603
+2025-07,refrigeration,ge/fcm16slb,GE FCM16SLB,3,135,6,212,0.5685
+2025-07,refrigeration,true/t23f,True T-23F,4,458,6,651,0.4218
+2025-07,refrigeration,sub-zero/611s3,Sub Zero 611/S 3,4,539,4,436,-0.1923
+2025-07,refrigeration,true/gdm49fld,True GDM-49F-LD,3,900,4,450,-0.5000
+2025-07,refrigeration,true/t35,True T-35,9,110,4,426,2.8679
+2025-07,food_preparation,taylor/44133,Taylor 441-33,3,400,3,230,-0.4250
+2025-07,holding_warming,winston/ha4507,WINSTON HA4507,3,105,3,110,0.0476
+2025-07,beverage,bunn/imix5,Bunn IMIX-5,3,0,3,151,15099.0000
+2025-07,beverage,bunn/ultra2,Bunn ULTRA-2,3,445,3,462,0.0382
+2025-06,cooking,merrychef/eikone2s,MerryChef EikonE2S,4,667,3,1525,1.2864
+2025-06,refrigeration,habco/se18,Habco SE18,8,280,12,196,-0.3005
+2025-06,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,11,150,9,209,0.3931
+2025-06,refrigeration,true/t35,True T-35,5,510,9,110,-0.7843
+2025-06,refrigeration,true/t19f,True T-19F,5,105,6,76,-0.2763
+2025-06,refrigeration,true/gdm41sl54hcld,True GDM-41SL-54-HC-LD,3,205,5,168,-0.1793
+2025-06,refrigeration,galanz/glr33mbke23,Galanz GLR33MBKE23,4,0,3,3,300.0000
+2025-06,refrigeration,true/gdm49fld,True GDM-49F-LD,3,385,3,900,1.3376
+2025-06,beverage,bunn/imix5,Bunn IMIX-5,5,56,3,0,-0.9998
+2025-05,cooking,pitco-frialator/sg14,Pitco Frialator SG14,3,240,11,235,-0.0216
+2025-05,cooking,turbochef/hhc2020,Turbochef HhC2020,4,1475,5,1949,0.3218
+2025-05,cooking,merrychef/eikone2s,MerryChef EikonE2S,3,605,4,667,0.1025
+2025-05,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,7,50,11,150,2.0000
+2025-05,refrigeration,habco/se18,Habco SE18,5,250,8,280,0.1180
+2025-05,refrigeration,true/t19f,True T-19F,4,418,5,105,-0.7485
+2025-05,refrigeration,true/t35,True T-35,9,384,5,510,0.3281
+2025-05,refrigeration,galanz/glr33mbke23,Galanz GLR33MBKE23,4,24,4,0,-0.9996
+2025-05,refrigeration,true/gdm72hc,True GDM-72-HC,23,1000,4,875,-0.1250
+2025-05,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,3,120,4,49,-0.5958
+2025-05,refrigeration,continental/sw72,Continental SW72,4,285,3,155,-0.4561
+2025-05,refrigeration,true/gdm49fld,True GDM-49F-LD,5,1000,3,385,-0.6150
+2025-05,refrigeration,true/gdm72,True GDM-72,4,793,3,400,-0.4953
+2025-05,refrigeration,true/tssu7230mbst,True TSSU-72-30M-B-ST,4,76,3,300,2.9468
+2025-05,display_merchandising,true/tvm48slhc,True TVM-48SL-HC,5,750,5,460,-0.3867
+2025-04,cooking,merrychef/eikone2s,MerryChef EikonE2S,3,1100,3,605,-0.4500
+2025-04,refrigeration,true/gdm72hc,True GDM-72-HC,16,893,23,1000,0.1204
+2025-04,refrigeration,true/gdm72fhc,True GDM-72F-HC,10,1049,9,1000,-0.0467
+2025-04,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,5,310,7,50,-0.8387
+2025-04,refrigeration,true/gdm49hc,True GDM-49-HC,3,775,6,800,0.0323
+2025-04,refrigeration,habco/se18,Habco SE18,5,331,5,250,-0.2447
+2025-04,refrigeration,true/gdm49fld,True GDM-49F-LD,6,1250,5,1000,-0.2000
+2025-04,refrigeration,true/t35hc,True T-35-HC,3,750,4,711,-0.0527
+2025-04,refrigeration,true/gdm49fhc,True GDM-49F-HC,5,1149,3,750,-0.3472
+2024-12,cooking,merrychef/eikone2s,MerryChef EikonE2S,3,1725,5,1601,-0.0719
+2024-12,cooking,alto-shaam/ctp1010e,Alto Shaam CTP10-10E,7,105,4,123,0.1715
+2024-12,cooking,amana/rcs10ts,Amana RCS10TS,8,93,3,70,-0.2432
+2024-12,refrigeration,habco/se18,Habco SE18,17,299,28,273,-0.0886
+2024-12,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,17,145,14,201,0.3862
+2024-12,refrigeration,true/gdm41sl54ld,True GDM-41SL-54-LD,5,200,5,100,-0.5000
+2024-12,refrigeration,true/t19f,True T-19F,4,78,5,625,7.0123
+2024-12,refrigeration,true/gdm49f,True GDM-49F,3,384,4,146,-0.6211
+2024-12,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,6,413,4,295,-0.2857
+2024-12,refrigeration,true/gdm12,True GDM-12,6,206,3,150,-0.2701
+2024-12,refrigeration,true/t35hc,True T-35-HC,10,887,3,925,0.0428
+2024-12,beverage,bunn/axiom06twin,Bunn AXIOM06TWIN,4,50,3,60,0.1998
+2024-11,refrigeration,habco/se18,Habco SE18,20,238,17,299,0.2589
+2024-11,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,13,195,17,145,-0.2564
+2024-11,refrigeration,true/t35hc,True T-35-HC,3,1001,10,887,-0.1139
+2024-11,refrigeration,true/t35,True T-35,9,310,7,425,0.3710
+2024-11,refrigeration,true/gdm12,True GDM-12,5,100,6,206,1.0551
+2024-11,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,8,398,6,413,0.0390
+2024-11,refrigeration,true/gdm41sl54ld,True GDM-41SL-54-LD,6,170,5,200,0.1765
+2024-11,refrigeration,habco/se12,Habco SE12,4,218,4,173,-0.2038
+2024-11,refrigeration,true/t19f,True T-19F,8,203,4,78,-0.6148
+2024-11,refrigeration,true/gdm49f,True GDM-49F,5,345,3,384,0.1130
+2024-11,refrigeration,true/t49,True T-49,3,330,3,340,0.0303
+2024-09,cooking,merrychef/eikone2s,MerryChef EikonE2S,3,2000,4,1500,-0.2500
+2024-09,cooking,alto-shaam/ctp1010e,Alto Shaam CTP10-10E,7,309,3,110,-0.6440
+2024-09,cooking,apw-wyott/hrs755t,APW Wyott HRS755T,3,38,3,175,3.6053
+2024-09,refrigeration,dukers/dbb72m3,DUKERS DBB72-M3,4,352,4,540,0.5363
+2024-09,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,3,116,4,198,0.7050
+2024-09,refrigeration,dukers/d28f,DUKERS D28F,4,651,3,575,-0.1161
+2024-09,refrigeration,follett/ref5,Follett REF5,3,185,3,5,-0.9730
+2024-09,refrigeration,randell/bc18,Randell BC-18,3,155,3,1150,6.4189
+2024-09,food_preparation,hobart/mg2032,Hobart MG2032,6,2850,6,4050,0.4211
+2024-09,food_preparation,olde-tyme/pn2,Olde Tyme PN2,3,105,3,36,-0.6571
+2024-09,beverage,fresh-n-squeeze/pos1,Fresh N Squeeze POS-1,5,1025,7,810,-0.2098
+2024-09,other_equipment,star/sp700,Star SP700,3,12,3,33,1.7477
+2024-06,cooking,alto-shaam/ctp1010e,Alto Shaam CTP10-10E,3,145,5,310,1.1378
+2024-06,cooking,turbochef/encore2,Turbochef Encore 2,4,351,5,225,-0.3581
+2024-06,cooking,cleveland/bmr32,Cleveland BMR32,5,245,4,55,-0.7755
+2024-06,refrigeration,true/gdm12,True GDM-12,3,41,8,62,0.5124
+2024-06,refrigeration,habco/se18,Habco SE18,3,299,6,300,0.0034
+2024-06,refrigeration,true/t35,True T-35,3,801,6,443,-0.4476
+2024-06,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,3,100,5,125,0.2499
+2024-06,refrigeration,randell/bc18,Randell BC-18,4,393,4,230,-0.4137
+2024-06,refrigeration,true/gdm49fld,True GDM-49F-LD,3,1350,3,1035,-0.2333
+2024-06,food_preparation,hobart/mg2032,Hobart MG2032,11,2600,13,1950,-0.2500
+2024-05,refrigeration,atosa/p380wa,Atosa P380WA,3,800,4,328,-0.5906
+2024-05,refrigeration,randell/bc18,Randell BC-18,7,417,4,393,-0.0591
+2024-05,refrigeration,habco/se18,Habco SE18,16,305,3,299,-0.0197
+2024-05,refrigeration,true/gdm12,True GDM-12,5,100,3,41,-0.5900
+2024-05,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,21,250,3,100,-0.6000
+2024-05,refrigeration,true/t35,True T-35,10,437,3,801,0.8351
+2024-05,food_preparation,hobart/mg2032,Hobart MG2032,17,3500,11,2600,-0.2571
+2024-03,refrigeration,true/tg2r2s,True TG2R-2S,10,425,9,500,0.1765
+2024-03,refrigeration,randell/bc18,Randell BC-18,4,287,7,199,-0.3054
+2024-03,refrigeration,habco/se18,Habco SE18,15,299,6,305,0.0201
+2024-03,refrigeration,true/tg1r1s,True TG1R-1S,3,210,5,425,1.0239
+2024-03,refrigeration,delfield/ucd4464n12dd5,Delfield UCD4464N-12-DD5,3,310,4,78,-0.7500
+2024-03,refrigeration,beverage-air/sm49n,Beverage Air SM49N,3,50,3,1,-0.9848
+2024-03,refrigeration,true/gdm49,True GDM-49,3,800,3,500,-0.3750
+2024-03,refrigeration,true/t23f,True T-23F,5,210,3,675,2.2131
+2024-03,beverage,bunn/imix5,Bunn IMIX-5,4,41,5,21,-0.4879
+2024-02,cooking,hatco/tq20ba,Hatco TQ-20BA,3,10,3,100,9.0000
+2024-02,refrigeration,habco/se18,Habco SE18,8,284,15,299,0.0528
+2024-02,refrigeration,true/tg2r2s,True TG2R-2S,17,524,10,425,-0.1889
+2024-02,refrigeration,true/gdm41sl48hcld,True GDM-41SL-48-HC-LD,3,310,9,202,-0.3484
+2024-02,refrigeration,true/gdm12,True GDM-12,4,111,7,130,0.1758
+2024-02,refrigeration,true/t23f,True T-23F,5,400,5,210,-0.4748
+2024-02,refrigeration,beverage-air/sm49n,Beverage Air SM49N,5,56,3,50,-0.1071
+2024-02,refrigeration,true/gdm49,True GDM-49,4,800,3,800,0.0000
+2024-02,refrigeration,true/tg1r1s,True TG1R-1S,10,380,3,210,-0.4474
+2024-02,food_preparation,hobart/d300,Hobart D300,3,1125,3,1400,0.2444
+2024-02,holding_warming,alto-shaam/1000up,Alto Shaam 1000UP,3,450,3,800,0.7778
+2024-02,beverage,bunn/imix5,Bunn IMIX-5,6,100,4,41,-0.5900

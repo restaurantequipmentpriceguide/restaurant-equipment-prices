@@ -1,0 +1,265 @@
+month,category,category_name,change,compared,rose,fell,unchanged,category_sales,published_date,url
+2026-09,cooking,Cooking Equipment,,2,2,0,0,117,2026-10-08,https://restaurantequipmentpriceguide.com/price-index/2026-09/
+2026-09,refrigeration,Refrigeration and Ice,0.0787,7,5,1,1,229,2026-10-08,https://restaurantequipmentpriceguide.com/price-index/2026-09/
+2026-09,food_preparation,Food Preparation,,0,0,0,0,53,2026-10-08,https://restaurantequipmentpriceguide.com/price-index/2026-09/
+2026-09,warewashing,Dish Washing Equipment,,0,0,0,0,7,2026-10-08,https://restaurantequipmentpriceguide.com/price-index/2026-09/
+2026-09,holding_warming,Food Holding and Warming,,1,1,0,0,34,2026-10-08,https://restaurantequipmentpriceguide.com/price-index/2026-09/
+2026-09,beverage,Beverage Equipment,,0,0,0,0,28,2026-10-08,https://restaurantequipmentpriceguide.com/price-index/2026-09/
+2026-09,display_merchandising,Food Display and Merchandising,,1,1,0,0,33,2026-10-08,https://restaurantequipmentpriceguide.com/price-index/2026-09/
+2026-09,work_tables_stations,Work Tables and Stations,,0,0,0,0,6,2026-10-08,https://restaurantequipmentpriceguide.com/price-index/2026-09/
+2026-09,sinks,Commercial Sinks,,0,0,0,0,5,2026-10-08,https://restaurantequipmentpriceguide.com/price-index/2026-09/
+2026-09,storage_transport,Storage and Transport,,0,0,0,0,16,2026-10-08,https://restaurantequipmentpriceguide.com/price-index/2026-09/
+2026-09,other_equipment,Other Equipment,,0,0,0,0,15,2026-10-08,https://restaurantequipmentpriceguide.com/price-index/2026-09/
+2026-08,cooking,Cooking Equipment,,2,1,1,0,102,2026-09-08,https://restaurantequipmentpriceguide.com/price-index/2026-08/
+2026-08,refrigeration,Refrigeration and Ice,-0.0361,10,4,6,0,234,2026-09-08,https://restaurantequipmentpriceguide.com/price-index/2026-08/
+2026-08,food_preparation,Food Preparation,,0,0,0,0,64,2026-09-08,https://restaurantequipmentpriceguide.com/price-index/2026-08/
+2026-08,warewashing,Dish Washing Equipment,,0,0,0,0,3,2026-09-08,https://restaurantequipmentpriceguide.com/price-index/2026-08/
+2026-08,holding_warming,Food Holding and Warming,,0,0,0,0,29,2026-09-08,https://restaurantequipmentpriceguide.com/price-index/2026-08/
+2026-08,beverage,Beverage Equipment,,0,0,0,0,59,2026-09-08,https://restaurantequipmentpriceguide.com/price-index/2026-08/
+2026-08,display_merchandising,Food Display and Merchandising,,1,0,1,0,36,2026-09-08,https://restaurantequipmentpriceguide.com/price-index/2026-08/
+2026-08,work_tables_stations,Work Tables and Stations,,0,0,0,0,1,2026-09-08,https://restaurantequipmentpriceguide.com/price-index/2026-08/
+2026-08,sinks,Commercial Sinks,,0,0,0,0,1,2026-09-08,https://restaurantequipmentpriceguide.com/price-index/2026-08/
+2026-08,storage_transport,Storage and Transport,,0,0,0,0,2,2026-09-08,https://restaurantequipmentpriceguide.com/price-index/2026-08/
+2026-08,other_equipment,Other Equipment,,0,0,0,0,11,2026-09-08,https://restaurantequipmentpriceguide.com/price-index/2026-08/
+2026-07,cooking,Cooking Equipment,,0,0,0,0,84,2026-08-08,https://restaurantequipmentpriceguide.com/price-index/2026-07/
+2026-07,refrigeration,Refrigeration and Ice,-0.1475,12,5,7,0,240,2026-08-08,https://restaurantequipmentpriceguide.com/price-index/2026-07/
+2026-07,food_preparation,Food Preparation,,2,1,1,0,52,2026-08-08,https://restaurantequipmentpriceguide.com/price-index/2026-07/
+2026-07,warewashing,Dish Washing Equipment,,0,0,0,0,4,2026-08-08,https://restaurantequipmentpriceguide.com/price-index/2026-07/
+2026-07,holding_warming,Food Holding and Warming,,0,0,0,0,38,2026-08-08,https://restaurantequipmentpriceguide.com/price-index/2026-07/
+2026-07,beverage,Beverage Equipment,,0,0,0,0,54,2026-08-08,https://restaurantequipmentpriceguide.com/price-index/2026-07/
+2026-07,display_merchandising,Food Display and Merchandising,,1,1,0,0,30,2026-08-08,https://restaurantequipmentpriceguide.com/price-index/2026-07/
+2026-07,work_tables_stations,Work Tables and Stations,,0,0,0,0,0,2026-08-08,https://restaurantequipmentpriceguide.com/price-index/2026-07/
+2026-07,sinks,Commercial Sinks,,0,0,0,0,2,2026-08-08,https://restaurantequipmentpriceguide.com/price-index/2026-07/
+2026-07,storage_transport,Storage and Transport,,0,0,0,0,1,2026-08-08,https://restaurantequipmentpriceguide.com/price-index/2026-07/
+2026-07,other_equipment,Other Equipment,,0,0,0,0,1,2026-08-08,https://restaurantequipmentpriceguide.com/price-index/2026-07/
+2026-06,cooking,Cooking Equipment,,0,0,0,0,93,2026-07-08,https://restaurantequipmentpriceguide.com/price-index/2026-06/
+2026-06,refrigeration,Refrigeration and Ice,-0.0184,12,4,7,1,324,2026-07-08,https://restaurantequipmentpriceguide.com/price-index/2026-06/
+2026-06,food_preparation,Food Preparation,,2,1,1,0,59,2026-07-08,https://restaurantequipmentpriceguide.com/price-index/2026-06/
+2026-06,warewashing,Dish Washing Equipment,,0,0,0,0,2,2026-07-08,https://restaurantequipmentpriceguide.com/price-index/2026-06/
+2026-06,holding_warming,Food Holding and Warming,,0,0,0,0,29,2026-07-08,https://restaurantequipmentpriceguide.com/price-index/2026-06/
+2026-06,beverage,Beverage Equipment,,1,1,0,0,61,2026-07-08,https://restaurantequipmentpriceguide.com/price-index/2026-06/
+2026-06,display_merchandising,Food Display and Merchandising,,0,0,0,0,28,2026-07-08,https://restaurantequipmentpriceguide.com/price-index/2026-06/
+2026-06,work_tables_stations,Work Tables and Stations,,0,0,0,0,3,2026-07-08,https://restaurantequipmentpriceguide.com/price-index/2026-06/
+2026-06,sinks,Commercial Sinks,,0,0,0,0,4,2026-07-08,https://restaurantequipmentpriceguide.com/price-index/2026-06/
+2026-06,storage_transport,Storage and Transport,,0,0,0,0,10,2026-07-08,https://restaurantequipmentpriceguide.com/price-index/2026-06/
+2026-06,other_equipment,Other Equipment,,0,0,0,0,2,2026-07-08,https://restaurantequipmentpriceguide.com/price-index/2026-06/
+2026-05,cooking,Cooking Equipment,,1,1,0,0,104,2026-06-08,https://restaurantequipmentpriceguide.com/price-index/2026-05/
+2026-05,refrigeration,Refrigeration and Ice,-0.1561,5,1,4,0,209,2026-06-08,https://restaurantequipmentpriceguide.com/price-index/2026-05/
+2026-05,food_preparation,Food Preparation,,3,0,3,0,53,2026-06-08,https://restaurantequipmentpriceguide.com/price-index/2026-05/
+2026-05,warewashing,Dish Washing Equipment,,0,0,0,0,6,2026-06-08,https://restaurantequipmentpriceguide.com/price-index/2026-05/
+2026-05,holding_warming,Food Holding and Warming,,0,0,0,0,26,2026-06-08,https://restaurantequipmentpriceguide.com/price-index/2026-05/
+2026-05,beverage,Beverage Equipment,,1,0,1,0,66,2026-06-08,https://restaurantequipmentpriceguide.com/price-index/2026-05/
+2026-05,display_merchandising,Food Display and Merchandising,,0,0,0,0,21,2026-06-08,https://restaurantequipmentpriceguide.com/price-index/2026-05/
+2026-05,work_tables_stations,Work Tables and Stations,,0,0,0,0,3,2026-06-08,https://restaurantequipmentpriceguide.com/price-index/2026-05/
+2026-05,sinks,Commercial Sinks,,0,0,0,0,5,2026-06-08,https://restaurantequipmentpriceguide.com/price-index/2026-05/
+2026-05,storage_transport,Storage and Transport,,0,0,0,0,6,2026-06-08,https://restaurantequipmentpriceguide.com/price-index/2026-05/
+2026-05,other_equipment,Other Equipment,,0,0,0,0,1,2026-06-08,https://restaurantequipmentpriceguide.com/price-index/2026-05/
+2026-04,cooking,Cooking Equipment,,2,0,2,0,124,2026-05-08,https://restaurantequipmentpriceguide.com/price-index/2026-04/
+2026-04,refrigeration,Refrigeration and Ice,-0.2380,6,2,4,0,242,2026-05-08,https://restaurantequipmentpriceguide.com/price-index/2026-04/
+2026-04,food_preparation,Food Preparation,,2,0,2,0,64,2026-05-08,https://restaurantequipmentpriceguide.com/price-index/2026-04/
+2026-04,warewashing,Dish Washing Equipment,,0,0,0,0,2,2026-05-08,https://restaurantequipmentpriceguide.com/price-index/2026-04/
+2026-04,holding_warming,Food Holding and Warming,,1,0,1,0,28,2026-05-08,https://restaurantequipmentpriceguide.com/price-index/2026-04/
+2026-04,beverage,Beverage Equipment,,2,1,1,0,83,2026-05-08,https://restaurantequipmentpriceguide.com/price-index/2026-04/
+2026-04,display_merchandising,Food Display and Merchandising,,1,1,0,0,21,2026-05-08,https://restaurantequipmentpriceguide.com/price-index/2026-04/
+2026-04,work_tables_stations,Work Tables and Stations,,0,0,0,0,3,2026-05-08,https://restaurantequipmentpriceguide.com/price-index/2026-04/
+2026-04,sinks,Commercial Sinks,,0,0,0,0,4,2026-05-08,https://restaurantequipmentpriceguide.com/price-index/2026-04/
+2026-04,storage_transport,Storage and Transport,,0,0,0,0,2,2026-05-08,https://restaurantequipmentpriceguide.com/price-index/2026-04/
+2026-04,other_equipment,Other Equipment,,0,0,0,0,0,2026-05-08,https://restaurantequipmentpriceguide.com/price-index/2026-04/
+2026-03,cooking,Cooking Equipment,,2,1,1,0,165,2026-04-08,https://restaurantequipmentpriceguide.com/price-index/2026-03/
+2026-03,refrigeration,Refrigeration and Ice,-0.0590,5,2,3,0,286,2026-04-08,https://restaurantequipmentpriceguide.com/price-index/2026-03/
+2026-03,food_preparation,Food Preparation,,0,0,0,0,68,2026-04-08,https://restaurantequipmentpriceguide.com/price-index/2026-03/
+2026-03,warewashing,Dish Washing Equipment,,0,0,0,0,6,2026-04-08,https://restaurantequipmentpriceguide.com/price-index/2026-03/
+2026-03,holding_warming,Food Holding and Warming,,0,0,0,0,39,2026-04-08,https://restaurantequipmentpriceguide.com/price-index/2026-03/
+2026-03,beverage,Beverage Equipment,,0,0,0,0,60,2026-04-08,https://restaurantequipmentpriceguide.com/price-index/2026-03/
+2026-03,display_merchandising,Food Display and Merchandising,,0,0,0,0,24,2026-04-08,https://restaurantequipmentpriceguide.com/price-index/2026-03/
+2026-03,work_tables_stations,Work Tables and Stations,,0,0,0,0,6,2026-04-08,https://restaurantequipmentpriceguide.com/price-index/2026-03/
+2026-03,sinks,Commercial Sinks,,0,0,0,0,4,2026-04-08,https://restaurantequipmentpriceguide.com/price-index/2026-03/
+2026-03,storage_transport,Storage and Transport,,0,0,0,0,7,2026-04-08,https://restaurantequipmentpriceguide.com/price-index/2026-03/
+2026-03,other_equipment,Other Equipment,,0,0,0,0,2,2026-04-08,https://restaurantequipmentpriceguide.com/price-index/2026-03/
+2026-01,cooking,Cooking Equipment,,4,3,1,0,97,2026-02-08,https://restaurantequipmentpriceguide.com/price-index/2026-01/
+2026-01,refrigeration,Refrigeration and Ice,0.2272,7,4,3,0,183,2026-02-08,https://restaurantequipmentpriceguide.com/price-index/2026-01/
+2026-01,food_preparation,Food Preparation,,2,1,1,0,57,2026-02-08,https://restaurantequipmentpriceguide.com/price-index/2026-01/
+2026-01,warewashing,Dish Washing Equipment,,0,0,0,0,5,2026-02-08,https://restaurantequipmentpriceguide.com/price-index/2026-01/
+2026-01,holding_warming,Food Holding and Warming,,0,0,0,0,28,2026-02-08,https://restaurantequipmentpriceguide.com/price-index/2026-01/
+2026-01,beverage,Beverage Equipment,,0,0,0,0,43,2026-02-08,https://restaurantequipmentpriceguide.com/price-index/2026-01/
+2026-01,display_merchandising,Food Display and Merchandising,,0,0,0,0,20,2026-02-08,https://restaurantequipmentpriceguide.com/price-index/2026-01/
+2026-01,work_tables_stations,Work Tables and Stations,,0,0,0,0,0,2026-02-08,https://restaurantequipmentpriceguide.com/price-index/2026-01/
+2026-01,sinks,Commercial Sinks,,0,0,0,0,4,2026-02-08,https://restaurantequipmentpriceguide.com/price-index/2026-01/
+2026-01,storage_transport,Storage and Transport,,0,0,0,0,0,2026-02-08,https://restaurantequipmentpriceguide.com/price-index/2026-01/
+2026-01,other_equipment,Other Equipment,,0,0,0,0,7,2026-02-08,https://restaurantequipmentpriceguide.com/price-index/2026-01/
+2025-12,cooking,Cooking Equipment,0.1385,5,3,2,0,106,2026-01-08,https://restaurantequipmentpriceguide.com/price-index/2025-12/
+2025-12,refrigeration,Refrigeration and Ice,-0.1097,10,4,6,0,253,2026-01-08,https://restaurantequipmentpriceguide.com/price-index/2025-12/
+2025-12,food_preparation,Food Preparation,,0,0,0,0,69,2026-01-08,https://restaurantequipmentpriceguide.com/price-index/2025-12/
+2025-12,warewashing,Dish Washing Equipment,,0,0,0,0,8,2026-01-08,https://restaurantequipmentpriceguide.com/price-index/2025-12/
+2025-12,holding_warming,Food Holding and Warming,,0,0,0,0,30,2026-01-08,https://restaurantequipmentpriceguide.com/price-index/2025-12/
+2025-12,beverage,Beverage Equipment,,1,0,1,0,55,2026-01-08,https://restaurantequipmentpriceguide.com/price-index/2025-12/
+2025-12,display_merchandising,Food Display and Merchandising,,0,0,0,0,22,2026-01-08,https://restaurantequipmentpriceguide.com/price-index/2025-12/
+2025-12,work_tables_stations,Work Tables and Stations,,0,0,0,0,1,2026-01-08,https://restaurantequipmentpriceguide.com/price-index/2025-12/
+2025-12,sinks,Commercial Sinks,,0,0,0,0,0,2026-01-08,https://restaurantequipmentpriceguide.com/price-index/2025-12/
+2025-12,storage_transport,Storage and Transport,,0,0,0,0,2,2026-01-08,https://restaurantequipmentpriceguide.com/price-index/2025-12/
+2025-12,other_equipment,Other Equipment,,0,0,0,0,0,2026-01-08,https://restaurantequipmentpriceguide.com/price-index/2025-12/
+2025-11,cooking,Cooking Equipment,,3,1,2,0,119,2025-12-08,https://restaurantequipmentpriceguide.com/price-index/2025-11/
+2025-11,refrigeration,Refrigeration and Ice,-0.2833,7,2,5,0,254,2025-12-08,https://restaurantequipmentpriceguide.com/price-index/2025-11/
+2025-11,food_preparation,Food Preparation,,0,0,0,0,46,2025-12-08,https://restaurantequipmentpriceguide.com/price-index/2025-11/
+2025-11,warewashing,Dish Washing Equipment,,0,0,0,0,9,2025-12-08,https://restaurantequipmentpriceguide.com/price-index/2025-11/
+2025-11,holding_warming,Food Holding and Warming,,0,0,0,0,44,2025-12-08,https://restaurantequipmentpriceguide.com/price-index/2025-11/
+2025-11,beverage,Beverage Equipment,,0,0,0,0,56,2025-12-08,https://restaurantequipmentpriceguide.com/price-index/2025-11/
+2025-11,display_merchandising,Food Display and Merchandising,,0,0,0,0,23,2025-12-08,https://restaurantequipmentpriceguide.com/price-index/2025-11/
+2025-11,work_tables_stations,Work Tables and Stations,,0,0,0,0,0,2025-12-08,https://restaurantequipmentpriceguide.com/price-index/2025-11/
+2025-11,sinks,Commercial Sinks,,0,0,0,0,0,2025-12-08,https://restaurantequipmentpriceguide.com/price-index/2025-11/
+2025-11,storage_transport,Storage and Transport,,0,0,0,0,3,2025-12-08,https://restaurantequipmentpriceguide.com/price-index/2025-11/
+2025-11,other_equipment,Other Equipment,,0,0,0,0,1,2025-12-08,https://restaurantequipmentpriceguide.com/price-index/2025-11/
+2025-10,cooking,Cooking Equipment,,3,2,1,0,155,2025-11-08,https://restaurantequipmentpriceguide.com/price-index/2025-10/
+2025-10,refrigeration,Refrigeration and Ice,0.2309,10,7,3,0,318,2025-11-08,https://restaurantequipmentpriceguide.com/price-index/2025-10/
+2025-10,food_preparation,Food Preparation,,1,1,0,0,65,2025-11-08,https://restaurantequipmentpriceguide.com/price-index/2025-10/
+2025-10,warewashing,Dish Washing Equipment,,0,0,0,0,9,2025-11-08,https://restaurantequipmentpriceguide.com/price-index/2025-10/
+2025-10,holding_warming,Food Holding and Warming,,1,1,0,0,41,2025-11-08,https://restaurantequipmentpriceguide.com/price-index/2025-10/
+2025-10,beverage,Beverage Equipment,,2,1,1,0,75,2025-11-08,https://restaurantequipmentpriceguide.com/price-index/2025-10/
+2025-10,display_merchandising,Food Display and Merchandising,,0,0,0,0,31,2025-11-08,https://restaurantequipmentpriceguide.com/price-index/2025-10/
+2025-10,work_tables_stations,Work Tables and Stations,,0,0,0,0,2,2025-11-08,https://restaurantequipmentpriceguide.com/price-index/2025-10/
+2025-10,sinks,Commercial Sinks,,0,0,0,0,1,2025-11-08,https://restaurantequipmentpriceguide.com/price-index/2025-10/
+2025-10,storage_transport,Storage and Transport,,0,0,0,0,6,2025-11-08,https://restaurantequipmentpriceguide.com/price-index/2025-10/
+2025-10,other_equipment,Other Equipment,,0,0,0,0,10,2025-11-08,https://restaurantequipmentpriceguide.com/price-index/2025-10/
+2025-09,cooking,Cooking Equipment,-0.2000,5,2,3,0,155,2025-10-08,https://restaurantequipmentpriceguide.com/price-index/2025-09/
+2025-09,refrigeration,Refrigeration and Ice,-0.1242,8,3,5,0,258,2025-10-08,https://restaurantequipmentpriceguide.com/price-index/2025-09/
+2025-09,food_preparation,Food Preparation,,0,0,0,0,61,2025-10-08,https://restaurantequipmentpriceguide.com/price-index/2025-09/
+2025-09,warewashing,Dish Washing Equipment,,1,1,0,0,9,2025-10-08,https://restaurantequipmentpriceguide.com/price-index/2025-09/
+2025-09,holding_warming,Food Holding and Warming,,0,0,0,0,45,2025-10-08,https://restaurantequipmentpriceguide.com/price-index/2025-09/
+2025-09,beverage,Beverage Equipment,2.1384,5,4,1,0,101,2025-10-08,https://restaurantequipmentpriceguide.com/price-index/2025-09/
+2025-09,display_merchandising,Food Display and Merchandising,,0,0,0,0,30,2025-10-08,https://restaurantequipmentpriceguide.com/price-index/2025-09/
+2025-09,work_tables_stations,Work Tables and Stations,,0,0,0,0,0,2025-10-08,https://restaurantequipmentpriceguide.com/price-index/2025-09/
+2025-09,sinks,Commercial Sinks,,0,0,0,0,0,2025-10-08,https://restaurantequipmentpriceguide.com/price-index/2025-09/
+2025-09,storage_transport,Storage and Transport,,0,0,0,0,11,2025-10-08,https://restaurantequipmentpriceguide.com/price-index/2025-09/
+2025-09,other_equipment,Other Equipment,,0,0,0,0,1,2025-10-08,https://restaurantequipmentpriceguide.com/price-index/2025-09/
+2025-08,cooking,Cooking Equipment,,4,0,4,0,166,2025-09-08,https://restaurantequipmentpriceguide.com/price-index/2025-08/
+2025-08,refrigeration,Refrigeration and Ice,0.1932,10,7,3,0,233,2025-09-08,https://restaurantequipmentpriceguide.com/price-index/2025-08/
+2025-08,food_preparation,Food Preparation,,1,1,0,0,84,2025-09-08,https://restaurantequipmentpriceguide.com/price-index/2025-08/
+2025-08,warewashing,Dish Washing Equipment,,0,0,0,0,8,2025-09-08,https://restaurantequipmentpriceguide.com/price-index/2025-08/
+2025-08,holding_warming,Food Holding and Warming,,0,0,0,0,47,2025-09-08,https://restaurantequipmentpriceguide.com/price-index/2025-08/
+2025-08,beverage,Beverage Equipment,,3,0,3,0,107,2025-09-08,https://restaurantequipmentpriceguide.com/price-index/2025-08/
+2025-08,display_merchandising,Food Display and Merchandising,,1,0,1,0,32,2025-09-08,https://restaurantequipmentpriceguide.com/price-index/2025-08/
+2025-08,work_tables_stations,Work Tables and Stations,,0,0,0,0,9,2025-09-08,https://restaurantequipmentpriceguide.com/price-index/2025-08/
+2025-08,sinks,Commercial Sinks,,0,0,0,0,5,2025-09-08,https://restaurantequipmentpriceguide.com/price-index/2025-08/
+2025-08,storage_transport,Storage and Transport,,0,0,0,0,6,2025-09-08,https://restaurantequipmentpriceguide.com/price-index/2025-08/
+2025-08,other_equipment,Other Equipment,,0,0,0,0,0,2025-09-08,https://restaurantequipmentpriceguide.com/price-index/2025-08/
+2025-07,cooking,Cooking Equipment,,1,0,1,0,158,2025-08-08,https://restaurantequipmentpriceguide.com/price-index/2025-07/
+2025-07,refrigeration,Refrigeration and Ice,0.1267,8,4,4,0,313,2025-08-08,https://restaurantequipmentpriceguide.com/price-index/2025-07/
+2025-07,food_preparation,Food Preparation,,1,0,1,0,81,2025-08-08,https://restaurantequipmentpriceguide.com/price-index/2025-07/
+2025-07,warewashing,Dish Washing Equipment,,0,0,0,0,8,2025-08-08,https://restaurantequipmentpriceguide.com/price-index/2025-07/
+2025-07,holding_warming,Food Holding and Warming,,1,1,0,0,42,2025-08-08,https://restaurantequipmentpriceguide.com/price-index/2025-07/
+2025-07,beverage,Beverage Equipment,,2,2,0,0,66,2025-08-08,https://restaurantequipmentpriceguide.com/price-index/2025-07/
+2025-07,display_merchandising,Food Display and Merchandising,,0,0,0,0,37,2025-08-08,https://restaurantequipmentpriceguide.com/price-index/2025-07/
+2025-07,work_tables_stations,Work Tables and Stations,,0,0,0,0,5,2025-08-08,https://restaurantequipmentpriceguide.com/price-index/2025-07/
+2025-07,sinks,Commercial Sinks,,0,0,0,0,8,2025-08-08,https://restaurantequipmentpriceguide.com/price-index/2025-07/
+2025-07,storage_transport,Storage and Transport,,0,0,0,0,32,2025-08-08,https://restaurantequipmentpriceguide.com/price-index/2025-07/
+2025-07,other_equipment,Other Equipment,,0,0,0,0,1,2025-08-08,https://restaurantequipmentpriceguide.com/price-index/2025-07/
+2025-06,cooking,Cooking Equipment,,1,1,0,0,111,2025-07-08,https://restaurantequipmentpriceguide.com/price-index/2025-06/
+2025-06,refrigeration,Refrigeration and Ice,-0.1793,7,3,4,0,211,2025-07-08,https://restaurantequipmentpriceguide.com/price-index/2025-06/
+2025-06,food_preparation,Food Preparation,,0,0,0,0,67,2025-07-08,https://restaurantequipmentpriceguide.com/price-index/2025-06/
+2025-06,warewashing,Dish Washing Equipment,,0,0,0,0,4,2025-07-08,https://restaurantequipmentpriceguide.com/price-index/2025-06/
+2025-06,holding_warming,Food Holding and Warming,,0,0,0,0,42,2025-07-08,https://restaurantequipmentpriceguide.com/price-index/2025-06/
+2025-06,beverage,Beverage Equipment,,1,0,1,0,58,2025-07-08,https://restaurantequipmentpriceguide.com/price-index/2025-06/
+2025-06,display_merchandising,Food Display and Merchandising,,0,0,0,0,31,2025-07-08,https://restaurantequipmentpriceguide.com/price-index/2025-06/
+2025-06,work_tables_stations,Work Tables and Stations,,0,0,0,0,2,2025-07-08,https://restaurantequipmentpriceguide.com/price-index/2025-06/
+2025-06,sinks,Commercial Sinks,,0,0,0,0,1,2025-07-08,https://restaurantequipmentpriceguide.com/price-index/2025-06/
+2025-06,storage_transport,Storage and Transport,,0,0,0,0,3,2025-07-08,https://restaurantequipmentpriceguide.com/price-index/2025-06/
+2025-06,other_equipment,Other Equipment,,0,0,0,0,15,2025-07-08,https://restaurantequipmentpriceguide.com/price-index/2025-06/
+2025-05,cooking,Cooking Equipment,,3,2,1,0,121,2025-06-08,https://restaurantequipmentpriceguide.com/price-index/2025-05/
+2025-05,refrigeration,Refrigeration and Ice,-0.4561,11,4,7,0,271,2025-06-08,https://restaurantequipmentpriceguide.com/price-index/2025-05/
+2025-05,food_preparation,Food Preparation,,0,0,0,0,80,2025-06-08,https://restaurantequipmentpriceguide.com/price-index/2025-05/
+2025-05,warewashing,Dish Washing Equipment,,0,0,0,0,0,2025-06-08,https://restaurantequipmentpriceguide.com/price-index/2025-05/
+2025-05,holding_warming,Food Holding and Warming,,0,0,0,0,32,2025-06-08,https://restaurantequipmentpriceguide.com/price-index/2025-05/
+2025-05,beverage,Beverage Equipment,,0,0,0,0,68,2025-06-08,https://restaurantequipmentpriceguide.com/price-index/2025-05/
+2025-05,display_merchandising,Food Display and Merchandising,,1,0,1,0,37,2025-06-08,https://restaurantequipmentpriceguide.com/price-index/2025-05/
+2025-05,work_tables_stations,Work Tables and Stations,,0,0,0,0,1,2025-06-08,https://restaurantequipmentpriceguide.com/price-index/2025-05/
+2025-05,sinks,Commercial Sinks,,0,0,0,0,3,2025-06-08,https://restaurantequipmentpriceguide.com/price-index/2025-05/
+2025-05,storage_transport,Storage and Transport,,0,0,0,0,7,2025-06-08,https://restaurantequipmentpriceguide.com/price-index/2025-05/
+2025-05,other_equipment,Other Equipment,,0,0,0,0,2,2025-06-08,https://restaurantequipmentpriceguide.com/price-index/2025-05/
+2025-04,cooking,Cooking Equipment,,1,0,1,0,109,2025-05-08,https://restaurantequipmentpriceguide.com/price-index/2025-04/
+2025-04,refrigeration,Refrigeration and Ice,-0.1263,8,2,6,0,253,2025-05-08,https://restaurantequipmentpriceguide.com/price-index/2025-04/
+2025-04,food_preparation,Food Preparation,,0,0,0,0,51,2025-05-08,https://restaurantequipmentpriceguide.com/price-index/2025-04/
+2025-04,warewashing,Dish Washing Equipment,,0,0,0,0,2,2025-05-08,https://restaurantequipmentpriceguide.com/price-index/2025-04/
+2025-04,holding_warming,Food Holding and Warming,,0,0,0,0,42,2025-05-08,https://restaurantequipmentpriceguide.com/price-index/2025-04/
+2025-04,beverage,Beverage Equipment,,0,0,0,0,43,2025-05-08,https://restaurantequipmentpriceguide.com/price-index/2025-04/
+2025-04,display_merchandising,Food Display and Merchandising,,0,0,0,0,33,2025-05-08,https://restaurantequipmentpriceguide.com/price-index/2025-04/
+2025-04,work_tables_stations,Work Tables and Stations,,0,0,0,0,0,2025-05-08,https://restaurantequipmentpriceguide.com/price-index/2025-04/
+2025-04,sinks,Commercial Sinks,,0,0,0,0,0,2025-05-08,https://restaurantequipmentpriceguide.com/price-index/2025-04/
+2025-04,storage_transport,Storage and Transport,,0,0,0,0,0,2025-05-08,https://restaurantequipmentpriceguide.com/price-index/2025-04/
+2025-04,other_equipment,Other Equipment,,0,0,0,0,0,2025-05-08,https://restaurantequipmentpriceguide.com/price-index/2025-04/
+2024-12,cooking,Cooking Equipment,,3,1,2,0,118,2025-01-08,https://restaurantequipmentpriceguide.com/price-index/2024-12/
+2024-12,refrigeration,Refrigeration and Ice,-0.1794,8,3,5,0,308,2025-01-08,https://restaurantequipmentpriceguide.com/price-index/2024-12/
+2024-12,food_preparation,Food Preparation,,0,0,0,0,40,2025-01-08,https://restaurantequipmentpriceguide.com/price-index/2024-12/
+2024-12,warewashing,Dish Washing Equipment,,0,0,0,0,4,2025-01-08,https://restaurantequipmentpriceguide.com/price-index/2024-12/
+2024-12,holding_warming,Food Holding and Warming,,0,0,0,0,34,2025-01-08,https://restaurantequipmentpriceguide.com/price-index/2024-12/
+2024-12,beverage,Beverage Equipment,,1,1,0,0,60,2025-01-08,https://restaurantequipmentpriceguide.com/price-index/2024-12/
+2024-12,display_merchandising,Food Display and Merchandising,,0,0,0,0,40,2025-01-08,https://restaurantequipmentpriceguide.com/price-index/2024-12/
+2024-12,work_tables_stations,Work Tables and Stations,,0,0,0,0,4,2025-01-08,https://restaurantequipmentpriceguide.com/price-index/2024-12/
+2024-12,sinks,Commercial Sinks,,0,0,0,0,1,2025-01-08,https://restaurantequipmentpriceguide.com/price-index/2024-12/
+2024-12,storage_transport,Storage and Transport,,0,0,0,0,2,2025-01-08,https://restaurantequipmentpriceguide.com/price-index/2024-12/
+2024-12,other_equipment,Other Equipment,,0,0,0,0,5,2025-01-08,https://restaurantequipmentpriceguide.com/price-index/2024-12/
+2024-11,cooking,Cooking Equipment,,0,0,0,0,92,2024-12-08,https://restaurantequipmentpriceguide.com/price-index/2024-11/
+2024-11,refrigeration,Refrigeration and Ice,0.0390,11,7,4,0,263,2024-12-08,https://restaurantequipmentpriceguide.com/price-index/2024-11/
+2024-11,food_preparation,Food Preparation,,0,0,0,0,47,2024-12-08,https://restaurantequipmentpriceguide.com/price-index/2024-11/
+2024-11,warewashing,Dish Washing Equipment,,0,0,0,0,2,2024-12-08,https://restaurantequipmentpriceguide.com/price-index/2024-11/
+2024-11,holding_warming,Food Holding and Warming,,0,0,0,0,27,2024-12-08,https://restaurantequipmentpriceguide.com/price-index/2024-11/
+2024-11,beverage,Beverage Equipment,,0,0,0,0,60,2024-12-08,https://restaurantequipmentpriceguide.com/price-index/2024-11/
+2024-11,display_merchandising,Food Display and Merchandising,,0,0,0,0,36,2024-12-08,https://restaurantequipmentpriceguide.com/price-index/2024-11/
+2024-11,work_tables_stations,Work Tables and Stations,,0,0,0,0,2,2024-12-08,https://restaurantequipmentpriceguide.com/price-index/2024-11/
+2024-11,sinks,Commercial Sinks,,0,0,0,0,3,2024-12-08,https://restaurantequipmentpriceguide.com/price-index/2024-11/
+2024-11,storage_transport,Storage and Transport,,0,0,0,0,2,2024-12-08,https://restaurantequipmentpriceguide.com/price-index/2024-11/
+2024-11,other_equipment,Other Equipment,,0,0,0,0,3,2024-12-08,https://restaurantequipmentpriceguide.com/price-index/2024-11/
+2024-09,cooking,Cooking Equipment,,3,1,2,0,158,2024-10-08,https://restaurantequipmentpriceguide.com/price-index/2024-09/
+2024-09,refrigeration,Refrigeration and Ice,0.5363,5,3,2,0,219,2024-10-08,https://restaurantequipmentpriceguide.com/price-index/2024-09/
+2024-09,food_preparation,Food Preparation,,2,1,1,0,71,2024-10-08,https://restaurantequipmentpriceguide.com/price-index/2024-09/
+2024-09,warewashing,Dish Washing Equipment,,0,0,0,0,7,2024-10-08,https://restaurantequipmentpriceguide.com/price-index/2024-09/
+2024-09,holding_warming,Food Holding and Warming,,0,0,0,0,43,2024-10-08,https://restaurantequipmentpriceguide.com/price-index/2024-09/
+2024-09,beverage,Beverage Equipment,,1,0,1,0,66,2024-10-08,https://restaurantequipmentpriceguide.com/price-index/2024-09/
+2024-09,display_merchandising,Food Display and Merchandising,,0,0,0,0,33,2024-10-08,https://restaurantequipmentpriceguide.com/price-index/2024-09/
+2024-09,work_tables_stations,Work Tables and Stations,,0,0,0,0,0,2024-10-08,https://restaurantequipmentpriceguide.com/price-index/2024-09/
+2024-09,sinks,Commercial Sinks,,0,0,0,0,2,2024-10-08,https://restaurantequipmentpriceguide.com/price-index/2024-09/
+2024-09,storage_transport,Storage and Transport,,0,0,0,0,7,2024-10-08,https://restaurantequipmentpriceguide.com/price-index/2024-09/
+2024-09,other_equipment,Other Equipment,,1,1,0,0,15,2024-10-08,https://restaurantequipmentpriceguide.com/price-index/2024-09/
+2024-06,cooking,Cooking Equipment,,3,1,2,0,144,2024-07-08,https://restaurantequipmentpriceguide.com/price-index/2024-06/
+2024-06,refrigeration,Refrigeration and Ice,-0.1150,6,3,3,0,218,2024-07-08,https://restaurantequipmentpriceguide.com/price-index/2024-06/
+2024-06,food_preparation,Food Preparation,,1,0,1,0,61,2024-07-08,https://restaurantequipmentpriceguide.com/price-index/2024-06/
+2024-06,warewashing,Dish Washing Equipment,,0,0,0,0,2,2024-07-08,https://restaurantequipmentpriceguide.com/price-index/2024-06/
+2024-06,holding_warming,Food Holding and Warming,,0,0,0,0,26,2024-07-08,https://restaurantequipmentpriceguide.com/price-index/2024-06/
+2024-06,beverage,Beverage Equipment,,0,0,0,0,33,2024-07-08,https://restaurantequipmentpriceguide.com/price-index/2024-06/
+2024-06,display_merchandising,Food Display and Merchandising,,0,0,0,0,38,2024-07-08,https://restaurantequipmentpriceguide.com/price-index/2024-06/
+2024-06,work_tables_stations,Work Tables and Stations,,0,0,0,0,3,2024-07-08,https://restaurantequipmentpriceguide.com/price-index/2024-06/
+2024-06,sinks,Commercial Sinks,,0,0,0,0,2,2024-07-08,https://restaurantequipmentpriceguide.com/price-index/2024-06/
+2024-06,storage_transport,Storage and Transport,,0,0,0,0,11,2024-07-08,https://restaurantequipmentpriceguide.com/price-index/2024-06/
+2024-06,other_equipment,Other Equipment,,0,0,0,0,18,2024-07-08,https://restaurantequipmentpriceguide.com/price-index/2024-06/
+2024-05,cooking,Cooking Equipment,,0,0,0,0,103,2024-06-08,https://restaurantequipmentpriceguide.com/price-index/2024-05/
+2024-05,refrigeration,Refrigeration and Ice,-0.3245,6,1,5,0,206,2024-06-08,https://restaurantequipmentpriceguide.com/price-index/2024-05/
+2024-05,food_preparation,Food Preparation,,1,0,1,0,55,2024-06-08,https://restaurantequipmentpriceguide.com/price-index/2024-05/
+2024-05,warewashing,Dish Washing Equipment,,0,0,0,0,2,2024-06-08,https://restaurantequipmentpriceguide.com/price-index/2024-05/
+2024-05,holding_warming,Food Holding and Warming,,0,0,0,0,37,2024-06-08,https://restaurantequipmentpriceguide.com/price-index/2024-05/
+2024-05,beverage,Beverage Equipment,,0,0,0,0,42,2024-06-08,https://restaurantequipmentpriceguide.com/price-index/2024-05/
+2024-05,display_merchandising,Food Display and Merchandising,,0,0,0,0,21,2024-06-08,https://restaurantequipmentpriceguide.com/price-index/2024-05/
+2024-05,work_tables_stations,Work Tables and Stations,,0,0,0,0,0,2024-06-08,https://restaurantequipmentpriceguide.com/price-index/2024-05/
+2024-05,sinks,Commercial Sinks,,0,0,0,0,5,2024-06-08,https://restaurantequipmentpriceguide.com/price-index/2024-05/
+2024-05,storage_transport,Storage and Transport,,0,0,0,0,8,2024-06-08,https://restaurantequipmentpriceguide.com/price-index/2024-05/
+2024-05,other_equipment,Other Equipment,,0,0,0,0,12,2024-06-08,https://restaurantequipmentpriceguide.com/price-index/2024-05/
+2024-03,cooking,Cooking Equipment,,0,0,0,0,119,2024-04-08,https://restaurantequipmentpriceguide.com/price-index/2024-03/
+2024-03,refrigeration,Refrigeration and Ice,-0.1427,8,4,4,0,225,2024-04-08,https://restaurantequipmentpriceguide.com/price-index/2024-03/
+2024-03,food_preparation,Food Preparation,,0,0,0,0,79,2024-04-08,https://restaurantequipmentpriceguide.com/price-index/2024-03/
+2024-03,warewashing,Dish Washing Equipment,,0,0,0,0,4,2024-04-08,https://restaurantequipmentpriceguide.com/price-index/2024-03/
+2024-03,holding_warming,Food Holding and Warming,,0,0,0,0,40,2024-04-08,https://restaurantequipmentpriceguide.com/price-index/2024-03/
+2024-03,beverage,Beverage Equipment,,1,0,1,0,66,2024-04-08,https://restaurantequipmentpriceguide.com/price-index/2024-03/
+2024-03,display_merchandising,Food Display and Merchandising,,0,0,0,0,9,2024-04-08,https://restaurantequipmentpriceguide.com/price-index/2024-03/
+2024-03,work_tables_stations,Work Tables and Stations,,0,0,0,0,3,2024-04-08,https://restaurantequipmentpriceguide.com/price-index/2024-03/
+2024-03,sinks,Commercial Sinks,,0,0,0,0,6,2024-04-08,https://restaurantequipmentpriceguide.com/price-index/2024-03/
+2024-03,storage_transport,Storage and Transport,,0,0,0,0,5,2024-04-08,https://restaurantequipmentpriceguide.com/price-index/2024-03/
+2024-03,other_equipment,Other Equipment,,0,0,0,0,2,2024-04-08,https://restaurantequipmentpriceguide.com/price-index/2024-03/
+2024-02,cooking,Cooking Equipment,,1,1,0,0,135,2024-03-08,https://restaurantequipmentpriceguide.com/price-index/2024-02/
+2024-02,refrigeration,Refrigeration and Ice,-0.1480,8,2,6,0,251,2024-03-08,https://restaurantequipmentpriceguide.com/price-index/2024-02/
+2024-02,food_preparation,Food Preparation,,1,1,0,0,58,2024-03-08,https://restaurantequipmentpriceguide.com/price-index/2024-02/
+2024-02,warewashing,Dish Washing Equipment,,0,0,0,0,8,2024-03-08,https://restaurantequipmentpriceguide.com/price-index/2024-02/
+2024-02,holding_warming,Food Holding and Warming,,1,1,0,0,50,2024-03-08,https://restaurantequipmentpriceguide.com/price-index/2024-02/
+2024-02,beverage,Beverage Equipment,,1,0,1,0,53,2024-03-08,https://restaurantequipmentpriceguide.com/price-index/2024-02/
+2024-02,display_merchandising,Food Display and Merchandising,,0,0,0,0,20,2024-03-08,https://restaurantequipmentpriceguide.com/price-index/2024-02/
+2024-02,work_tables_stations,Work Tables and Stations,,0,0,0,0,1,2024-03-08,https://restaurantequipmentpriceguide.com/price-index/2024-02/
+2024-02,sinks,Commercial Sinks,,0,0,0,0,5,2024-03-08,https://restaurantequipmentpriceguide.com/price-index/2024-02/
+2024-02,storage_transport,Storage and Transport,,0,0,0,0,5,2024-03-08,https://restaurantequipmentpriceguide.com/price-index/2024-02/
+2024-02,other_equipment,Other Equipment,,0,0,0,0,4,2024-03-08,https://restaurantequipmentpriceguide.com/price-index/2024-02/
