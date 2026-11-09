@@ -4,9 +4,9 @@ What used commercial kitchen equipment actually sells for at auction: the median
 and a monthly price index by equipment category. Published by [Restaurant Equipment Price Guide](https://restaurantequipmentpriceguide.com/), which shows the
 same figures page by page and updates them every day. This repository is refreshed once a month.
 
-Data date: 2026-10-15. Rows: 551 in `data/values.csv` (models with a current price: 365 used, 186 new;
-168 makes, 10 categories, out of 2951 models on the site), 264 in
-`data/price-index.csv` (24 months, 2024-02 to 2026-09), 298 in `data/price-index-models.csv`.
+Data date: 2026-11-09. Rows: 521 in `data/values.csv` (models with a current price: 348 used, 173 new;
+158 makes, 10 categories, out of 2999 models on the site), 264 in
+`data/price-index.csv` (24 months, 2024-02 to 2026-10), 274 in `data/price-index-models.csv`.
 
 ## Files
 
@@ -51,11 +51,12 @@ The models behind each figure: `month`, `category`, `id`, `name`, `prev_sales`, 
 
 Ended lots from the public auction sources PCI Auctions and Restaurant Auction Company are read every day; only lots that sold count. A price is the hammer
 price per unit, without the buyer's premium: a lot of several identical units counts once, at the price per unit. Each lot is
-matched to one make and model. Smallwares, furniture, vehicles, parts and accessories, mixed lots and unsold lots are left
-out. Details: [how the prices are worked out](https://restaurantequipmentpriceguide.com/methodology/) and [the price index](https://restaurantequipmentpriceguide.com/price-index/).
+matched to one make and model. Smallwares, furniture, vehicles, parts and accessories, mixed lots, unsold lots and
+placeholder sales (not real prices: any sale under $1, a sale under $5 that is less than 5% of the median of the same
+model's other sales in the same condition, a sale under $5 that is the model's only sale in that condition, and a model's sales in a condition over the last 12 months, or before them, when all of them are under $5) are left out. Details: [how the prices are worked out](https://restaurantequipmentpriceguide.com/methodology/) and [the price index](https://restaurantequipmentpriceguide.com/price-index/).
 
 ## Licence and citation
 
 [CC BY 4.0](LICENSE): free to share and adapt, also commercially, with attribution and a link to https://restaurantequipmentpriceguide.com/.
 
-Cite as: Restaurant Equipment Price Guide, restaurantequipmentpriceguide.com, October 2026.
+Cite as: Restaurant Equipment Price Guide, restaurantequipmentpriceguide.com, November 2026.
