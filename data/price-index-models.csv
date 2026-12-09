@@ -1,4 +1,10 @@
 month,category,id,name,prev_sales,prev_median_usd,sales,median_usd,change
+2026-11,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,10,138,12,236,0.7164
+2026-11,refrigeration,habco/se18,Habco SE18,3,101,5,251,1.4851
+2026-11,refrigeration,true/t35hc,True T-35-HC,25,455,5,600,0.3187
+2026-11,refrigeration,true/t19fhc,True T-19F-HC,7,600,4,675,0.1250
+2026-11,refrigeration,true/t49f,True T-49F,3,875,3,200,-0.7714
+2026-11,food_preparation,hobart/m802,Hobart M802,3,2400,4,2104,-0.1234
 2026-10,refrigeration,true/t35hc,True T-35-HC,11,624,25,455,-0.2708
 2026-10,refrigeration,true/tsci600rgph,True TSCI-600R-G-PH,10,254,10,138,-0.4576
 2026-10,refrigeration,true/t19fhc,True T-19F-HC,7,574,7,600,0.0453
